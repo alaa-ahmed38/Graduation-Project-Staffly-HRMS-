@@ -121,7 +121,7 @@ Make sure you have the following installed:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/alaa-ahmed38/Graduation-Project-Staffly-HRMS-.git
+git clone https://github.com/alaa-ragabb/Graduation-Project-Staffly-HRMS-.git
 ```
 
 **2. Navigate to the project directory**
@@ -149,7 +149,7 @@ Start the backend and frontend services separately using their respective develo
 - **Project Name:** Staffly – Smart HRMS
 - **Project Type:** Graduation Project
 - **Development Approach:** Collaborative Team Development
-- **Repository:** [Graduation-Project-Staffly-HRMS-](https://github.com/alaa-ahmed38/Graduation-Project-Staffly-HRMS-)
+- **Repository:** [Graduation-Project-Staffly-HRMS-](https://github.com/alaa-ragabb/Graduation-Project-Staffly-HRMS-)
 
 ---
 
